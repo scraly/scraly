@@ -70,11 +70,11 @@ I've been a developer for more than 20 years, who loves to:
 ## <a href="https://dev.to/aurelievache"><img src="https://github.com/scraly/scraly/blob/master/dev-black.png" title="DEV" alt="DEV" width="25"/></a> Recent Articles on DEV.to
 
 <!-- BLOG-POST-LIST:START -->
+- [What a year! My 2026 in 25 talks](https://dev.to/aurelievache/what-a-year-my-2026-in-25-talks-81f)
 - [Understanding Kubernetes: part 64 – Kubernetes 1.38 Changelog](https://dev.to/aurelievache/understanding-kubernetes-part-64-kubernetes-138-changelog-1204)
 - [Understanding Kyverno: part 1 – What is Kyverno?](https://dev.to/aurelievache/understanding-kyverno-part-1-what-is-kyverno-2m5e)
 - [Understanding Kubernetes: part 63 – Kubernetes 1.37 Changelog](https://dev.to/aurelievache/understanding-kubernetes-part-63-kubernetes-137-changelog-713)
 - [Understanding Kubernetes: part 62 – Image Volume](https://dev.to/aurelievache/understanding-kubernetes-part-62-image-volume-59hf)
-- [Understanding Kubernetes: part 61 – Kubernetes 1.36 Changelog](https://dev.to/aurelievache/understanding-kubernetes-part-61-kubernetes-136-changelog-3cak)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://dev.to/aurelievache/)
